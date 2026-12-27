@@ -1,0 +1,20 @@
+{
+  "name": "aider_lint_fixer",
+  "package": "aider-lint-fixer",
+  "version": "1.0.0",
+  "title": "مكتبة aider_lint_fixer للغة APL",
+  "description": "مكتبة aider_lint_fixer للغة APL. كلمات عربية للغة APL تلف حزمة aider_lint_fixer.",
+  "entry": "aider_lint_fixer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aider-lint-fixer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aider_lint_fixer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aider_lint_fixer"
+}
