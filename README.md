@@ -1,3 +1,5 @@
+Last updated: 2026-12-27
+
 # مكتبة aider_lint_fixer للغة APL
 
 مكتبة aider_lint_fixer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aider_lint_fixer`.
